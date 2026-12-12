@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <title>اشترك معنا</title>
+</head>
+<body dir="rtl">
+    <div>
+        <img src="https://techsexperts.com/library-site/images/logo.svg" alt="">
+        <h1>اشترك معنا</h1>
+        <p>املأ البيانات دي وهنجهّز لك كارت العضوية خلال يومين.</p>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="index.html#books">الكتب</a></li>
+            <li><a href="index.html#ev">الفعاليات</a></li>
+            <li><a href="index2.html">اشترك معنا</a></li>
+        </ul>
+    </div>
+    <div>
+        <h2>استمارة الاشتراك</h2>
+        <h3>بياناتك</h3>
+        <form enctype="multipart/form-data">
+            <label for="name">الاسم بالكامل: </label>
+            <input type="text" name="name" id="name"
+            placeholder="مثال : أحمد محمد" required>
+            <br>
+            <br>
+            <label for="mail">الإيميل: </label>
+            <input type="email" name="email" id="mail"
+            placeholder="name@example.com" required>
+            <br>
+            <br>
+            <label for="tel">رقم الموبايل: </label>
+            <input type="tel" name="tel" id="tel"
+            placeholder="01xxxxxxxxx">
+            <br>
+            <br>
+            <label for="date">تاريخ الميلاد: </label>
+            <input type="date" name="date" id="date">
+            <h3>نوع الاشتراك</h3>
+            <input type="radio" name="ch">شهري
+            <input type="radio" name="ch">سنوي
+            <h3>اهتماماتك</h3>
+            <input type="checkbox" name="x[]">روايات 
+            <input type="checkbox" name="x[]">علوم 
+            <input type="checkbox" name="x[]">تاريخ 
+            <input type="checkbox" name="x[]"> كتب أطفال
+            <div>
+                <br>
+                <label for="select">الفرع الأقرب ليك:</label>
+                <select name="adrees" id="select">
+                    <option value="0" selected disabled>اختيار النوع</option>
+                    <option value="1">الحي الأول</option>
+                    <option value="2">الحي التانى</option>
+                    <option value="3">وسط البلد</option>
+                </select>
+                <br>
+                <br>
+            </div>
+            <label for="txt">ملاحظات:</label>
+            <textarea name="txt" id="txt" 
+            placeholder="لو عندك كتاب معين نفسك تجيبه اكتله هنا"></textarea>
+            <br> 
+            <br> 
+            <button type="submit">اشترك دلوقتي</button>
+            <button type="reset">امسح البيانات</button>
+        </form>
+    </div>
+    <div>
+        <br>
+        <a href="index.html">ارجع للصفحة الرئيسية</a>
+        <p>© 2026 مكتبة الحي. كل الحقوق محفوظة.</p>
+    </div>
+</body>
+</html>
