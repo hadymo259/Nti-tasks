@@ -1,0 +1,282 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+      font-family: "Roboto", sans-serif;
+
+}
+:root{
+    --b: rgb(165, 82, 243);
+    --or: rgb(240, 166, 30);
+    --gr: darkgrey;
+}
+body{
+    padding: 2% 13%;
+}
+.dg{
+    color: var(--gr);
+}
+section{
+    /* background-color: green; */
+    padding: 5px;
+}
+#header{
+    margin-bottom: 7%;
+    /* background-color: blue; */
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+input,button{
+    border: none;
+}
+input:focus,button:hover,select:hover{
+    outline: none;
+    cursor: pointer;
+}
+button:hover{
+    cursor: pointer;
+}
+.text-center{
+    text-align: center;
+}
+.d-inline-block{
+    display: inline-block;
+}
+ul{
+    list-style: none;
+}
+.v-middle{
+    vertical-align: middle;
+}
+.v-top{
+    vertical-align: top;
+}
+#header .car{
+    width: 17%;
+}
+#header .cat{
+    width: 69%;
+}
+#header .tel{
+    width: 13%;
+}
+#header .car i,.car2 i{
+    font-size: 1.4rem;
+}
+.m-10{
+    margin-right: 10%;
+}
+ul a:hover{
+    font-weight: 800;
+}
+.tel .tel-icon{
+    background-color: blueviolet;
+    padding: 11px 27px 13px 11px;
+    border-radius: 50%;
+    color: white;
+}
+.tel .num{
+    margin-left: 10px;
+    text-align: left;
+}
+.tel .num .number{
+    font-weight: 800;
+}
+#contact{
+    /* background-color: aqua; */
+    margin-bottom: 10%;
+}
+#contact h1{
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+.search{
+    width: 25%;
+    background-color: blueviolet;
+    border-radius: 22px;
+    padding: 3% 3% 1%;
+    margin-right: 25px;
+}
+.search *{
+    display: block;
+    margin-bottom: 5%;
+    width: 100%;
+}
+.search .book{
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 800;
+    margin-bottom: 6%;
+}
+select{
+    border: none;
+    background-color: var(--b);
+    border-radius: 9px;
+    padding: 5px;
+    color: white;
+}
+.rental,.return{
+    background-color: var(--b);
+    padding: 11px 5px 0px;
+    border-radius: 9px;
+}
+.rental p,.rental input,.return p,.return input{
+    border: none;
+    background-color: var(--b);
+    border-radius: 9px;
+    color: white;
+    font-size: 13px;
+}
+.rental p,.return p{
+    width: 43%;
+    display: inline-block;
+}
+.rental input,.return input{
+    width: 55%;
+    display: inline-block;
+    color: transparent;
+    
+}
+.search button{
+    margin-top: 15%;
+    padding: 5px;
+    background-color: var(--or);
+    color: white;
+    border-radius: 10px;
+}
+.middle-image{
+    width: 70%;
+    text-align: end;
+}
+.middle-image img{
+    width: 100%;
+    border-radius: 22px;
+    aspect-ratio: 1/.4;
+}
+#find{
+    margin-bottom: 8%;
+}
+.icon-type{
+    margin-right: 12.8%;
+}
+#icons{
+    margin-bottom: 8%;
+}
+.icon-type i{
+    background-color: var(--or);
+    padding: 11px 31px 12px 15px;
+    border-radius: 50%;
+    color: white;
+    margin-right: 7px;
+}
+.ad{
+    color: var(--gr);
+    font-size: 12px;
+}
+.text-p{
+    font-weight: 400;
+}
+.none{
+    margin-right: 0;
+}
+#i-one{
+    padding: 11px 27px 13px 13px;
+}
+.title-blog h2{
+    font-weight: 800;
+    margin-bottom: 3%;
+    font-size: 2.2rem;
+}
+.pic1{
+    width: 33%;
+}
+.pic1 .img-1 img{
+    width: 98%;
+    /* aspect-ratio: 1/1; */
+    margin-bottom: 3%;
+    border-radius: 22px;
+}
+.pic1 .how{
+    margin-bottom: 1%;
+    font-weight: 500;
+    font-size: 17px;
+}
+.pic1 .news{
+    color: var(--gr);
+    font-size: 15px;
+}
+#pics{
+    padding-left: 16px;
+    margin-bottom: 10%;
+}
+.kinds{
+    padding: 1% 3%;
+    background-color: rgb(247, 246, 246);
+    border-radius: 22px;
+    margin-bottom: 10%;
+}
+.kinds .imgkind{
+    width: 16%;
+}
+.kinds .imgkind img{
+    width: 50%;
+    background-color: transparent;
+    margin-right: 5%;
+}
+#jeep{
+    margin-right: 0;
+}
+.icon-type2 i{
+    background-color: var(--or);
+    padding: 11px 32px 12px 15px;
+    border-radius: 50%;
+    color: white;
+}
+.icon-type2{
+    width: 24%;
+    text-align: right;
+}
+.icon-type2 p{
+    text-align: left;
+}
+.car2{
+    width: 21%;
+}
+.icon-foot{
+    margin-bottom: 4%;
+}
+.footer div{
+    width: 24.5%;
+}
+.footer .part-one p{
+    width: 75%;
+    line-height: 1.4;
+    margin-bottom: 5%;
+}
+.part-one i{
+    margin-right: 12px;
+}
+.footer p{
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 23px;
+}
+.footer li{
+    margin-bottom: 10px;
+    /* color: var(--gr); */
+}
+#app-store,#google-play{
+    width: 50%;
+}
+.part-four img{
+    width: 100%;
+}
+#app-store{
+    margin-bottom: 27px;
+}
+.footer .part-one a:hover{
+    font-size: 1.3rem;
+}
